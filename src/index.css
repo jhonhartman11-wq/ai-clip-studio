@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Poppins:wght@900&family=Luckiest+Guy&family=Bangers&family=Lilita+One&family=Anton&family=Archivo+Black&family=Russo+One&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-luckiest-guy: "Luckiest Guy", cursive;
+  --font-bangers: "Bangers", cursive;
+  --font-lilita-one: "Lilita One", sans-serif;
+  --font-anton: "Anton", sans-serif;
+  --font-archivo-black: "Archivo Black", sans-serif;
+  --font-russo-one: "Russo One", sans-serif;
+}
+
+/* Modern & Minimal Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(9, 9, 11, 0.2);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 161, 170, 0.25);
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(161, 161, 170, 0.45);
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(161, 161, 170, 0.25) transparent;
+}
+

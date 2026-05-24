@@ -1,0 +1,6 @@
+{
+  "name": "AI Shorts Studio & Co-Pilot",
+  "description": "Platform editor klip video pendek otomatis dengan deteksi emosi, pembuat thumbnail cerdas, penulisan hook & CTA sosial media, dan penataan alur cerita mikro berbasis Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
